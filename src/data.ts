@@ -5,8 +5,11 @@
 /** Passer à true quand Glacimo a validé les prix ci-dessous : la mention « prix indicatifs » disparaît. */
 export const PRIX_CONFIRMES = false
 
-/** Numéro qui reçoit les commandes WhatsApp (indicatif 227, sans espace). */
-export const WHATSAPP = '22794958383'
+/**
+ * Numéro qui reçoit les commandes WhatsApp (indicatif compris) : celui de Glacimo.
+ * Pour des essais, le réglage VITE_WHATSAPP (fichier .env.local ou Vercel) le remplace sans toucher au code.
+ */
+export const WHATSAPP = (import.meta.env.VITE_WHATSAPP || '22794958383').replace(/\D/g, '')
 
 export const PRIX = { boule: 500 }
 
