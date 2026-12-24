@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glacimo, glaces artisanales italiennes à Niamey</title>
+<meta name="description" content="Glacimo, glacier et café à Niamey. Vingt parfums de glace artisanale italienne. Composez votre glace en ligne : pot, cornet ou gaufre, boules, nappage et garnitures.">
+<meta name="theme-color" content="#c2385d">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/img/hero_amarena.webp">
+<script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+<a class="saut" href="#commande">Aller à la commande</a>
+
+<header class="barre">
+  <a class="barre-logo" href="#accueil" aria-label="Glacimo, accueil"><img src="/logo.svg" alt="" width="60" height="72"></a>
+  <nav aria-label="Principale"><a href="#accueil">Parfums</a><a href="#carte">La carte</a><a href="#adresses">Nous trouver</a><a class="btn plein" href="#commande">Composer</a></nav>
+  <button class="panier" type="button" aria-label="Ma commande">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    <span class="panier-n" hidden>0</span>
+  </button>
+</header>
+
+<main>
+<section class="scene" id="accueil" aria-label="Parfums à la une">
+  <div class="fonds" aria-hidden="true"></div>
+  <p class="scene-nom" aria-hidden="true"></p>
+  <div class="scene-pot" aria-hidden="true"></div>
+  <div class="scene-texte">
+    <h1>Une envie… une glace&nbsp;!</h1>
+    <p class="scene-note" aria-live="polite"></p>
+    <button type="button" class="btn plein prendre">Mettre dans ma boîte</button>
+  </div>
+  <div class="fleches"><button type="button" class="rond" data-sens="-1" aria-label="Parfum précédent"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="rond" data-sens="1" aria-label="Parfum suivant"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  <ul class="dock" aria-label="Choisir un parfum"></ul>
+</section>
+
+<section class="phrase">
+  <p>La glace artisanale <button type="button" class="mot" data-avant="bissap" aria-label="Voir le parfum Bissap Citron Gingembre"><img src="/img/boule_bissap.webp" alt="" width="432" height="400" loading="lazy"></button> italienne, turbinée <button type="button" class="mot" data-avant="popcorn-caramel" aria-label="Voir le parfum Popcorn Caramel"><img src="/img/boule_popcorn-caramel.webp" alt="" width="432" height="400" loading="lazy"></button> pour les soirées <button type="button" class="mot" data-avant="mastixa" aria-label="Voir le parfum Mastixa"><img src="/img/boule_mastixa.webp" alt="" width="432" height="400" loading="lazy"></button> chaudes de Niamey.</p>
+</section>
+
+<section class="carte" id="carte" aria-label="La carte">
+  <article class="pan p-gaufre"><button type="button" class="pan-ouvre" aria-expanded="false"><h3>Gaufres</h3></button><img src="/img/gaufre-garnie.webp" alt="Gaufre avec trois boules de glace et du chocolat" loading="lazy" width="980" height="780"><div class="pan-bas"><p>Chaudes, avec la glace qui fond dessus. Nature, au chocolat ou aux fruits. Crêpes aussi, au comptoir.</p><button type="button" class="btn plein" data-zone="support" data-id="gaufre">Mettre dans ma boîte</button></div></article>
+  <article class="pan p-esquimau"><button type="button" class="pan-ouvre" aria-expanded="false"><h3>Esquimaux</h3></button><img src="/img/cote_esquimau.webp" alt="Esquimau au chocolat et aux noisettes" loading="lazy" width="768" height="912"><div class="pan-bas"><p>Enrobés et croquants, à manger en marchant.</p><button type="button" class="btn plein" data-zone="cote" data-id="esquimau">Mettre dans ma boîte</button></div></article>
+  <article class="pan p-granite"><button type="button" class="pan-ouvre" aria-expanded="false"><h3>Granités</h3></button><img src="/img/cote_granite.webp" alt="Granité rouge avec une paille" loading="lazy" width="768" height="912"><div class="pan-bas"><p>De la glace pilée et du fruit.</p><button type="button" class="btn plein" data-zone="cote" data-id="granite">Mettre dans ma boîte</button></div></article>
+  <article class="pan p-tiramisu"><button type="button" class="pan-ouvre" aria-expanded="false"><h3>Tiramisu</h3></button><img src="/img/cote_tiramisu.webp" alt="Tiramisu en verrine" loading="lazy" width="768" height="912"><div class="pan-bas"><p>En verrine, avec un café ou un thé au salon.</p><button type="button" class="btn plein" data-zone="cote" data-id="tiramisu">Mettre dans ma boîte</button></div></article>
+</section>
+
+<section class="adresses" id="adresses">
+  <h2>Deux adresses à&nbsp;Niamey</h2>
+  <article><h3>Rond-point Gadafawa</h3><p>Avenue de l’Indépendance</p><a class="tel" href="tel:+22794958383">94 95 83 83</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Glacimo+Avenue+de+l%27Ind%C3%A9pendance+Niamey">Itinéraire</a></article>
+  <article><h3>Centre aéré BCEAO</h3><p>Boulevard Tanimoune, Yantala</p><a class="tel" href="tel:+22789988383">89 98 83 83</a><dl><div><dt>Mardi à vendredi</dt><dd>15h30 à 23h30</dd></div><div><dt>Samedi, dimanche</dt><dd>14h30 à 23h30</dd></div><div><dt>Lundi</dt><dd>Fermé</dd></div></dl><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=13.5646684,2.0876046">Itinéraire</a></article>
+</section>
+
+<section class="atelier" id="commande" aria-labelledby="t-atelier">
+  <div class="comptoir ferme">
+    <div class="plateau"><div class="plan"></div><button type="button" class="btn plein ouvrir">Ouvrir la boîte</button><p class="annonce" role="status"></p><div class="dedans" role="group" aria-label="Dans la boîte"></div></div>
+    <div class="panneau">
+      <h2 id="t-atelier">Composez votre glace</h2>
+      <ol class="etapes"></ol>
+      <div class="zones">
+        <div class="zone z-support" data-etape="0"><h3>Supports</h3><div class="choix"></div></div>
+        <div class="zone z-boules" data-etape="1"><h3>Boules <span class="compte"></span></h3><div class="choix"></div></div>
+        <div class="zone z-nappage" data-etape="2"><h3>Nappage</h3><div class="choix"></div></div>
+        <div class="zone z-garniture" data-etape="3"><h3>Garnitures</h3><div class="choix"></div></div>
+        <div class="zone z-cote" data-etape="4"><h3>À côté</h3><div class="choix"></div></div>
+      </div>
+      <div class="caisse"><p class="total"><span></span></p><button type="button" class="annuler">Annuler</button><button type="button" class="btn plein valider">Voir le ticket</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="t-faq"><h2 id="t-faq">Bon à savoir</h2><div><details open><summary>Comment se passe la commande en ligne ?</summary><p>Vous composez votre glace, puis le ticket s’ouvre dans WhatsApp. Le glacier vous confirme le prix et l’heure. Vous payez sur place.</p></details>
+      <details><summary>Avez-vous des sorbets ?</summary><p>Le Sorbet Citron et le Bissap Citron Gingembre sont présentés comme naturels. En cas d’allergie, demandez la composition au comptoir.</p></details>
+      <details><summary>Faites-vous des bûches glacées pour les fêtes ?</summary><p>Oui, à Noël et en fin d’année. Réservez-les par téléphone.</p></details>
+      <details><summary>Peut-on s’asseoir sur place ?</summary><p>Oui, Glacimo est aussi un salon de thé et un café.</p></details></div></section>
+</main>
+
+<dialog class="ticket" aria-label="Votre commande"><form method="dialog"></form></dialog>
+
+<footer>
+  <img src="/logo.svg" alt="Glacimo" width="118" height="140" loading="lazy">
+  <p>Glaces artisanales italiennes, salon de thé et café.<br>Niamey, Niger</p>
+  <p><a href="tel:+22794958383">94 95 83 83</a><br><a href="mailto:glacimo@yahoo.fr">glacimo@yahoo.fr</a></p>
+  <p class="reseaux"><a href="https://www.facebook.com/people/Glacimo/100027157073490/" rel="noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/glacimoglaces/" rel="noopener" target="_blank">Instagram</a><a href="https://www.tiktok.com/@glacimoglaces" rel="noopener" target="_blank">TikTok</a></p>
+</footer>
+</body>
+</html>
